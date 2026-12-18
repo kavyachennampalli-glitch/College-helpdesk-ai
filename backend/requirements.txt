@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+psycopg2-binary
+pgvector
+python-dotenv
+passlib[bcrypt]
+pyjwt
+pymupdf
+sentence-transformers
+google-generativeai
